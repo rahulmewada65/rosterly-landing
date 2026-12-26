@@ -1,30 +1,55 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy policy | Markey HR</title><meta name="description" content="How Markey HR handles employee accounts, attendance, location and face verification data."><link rel="icon" href="brand/markey-hr-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="privacy.css"></head>
 <body><header><a href="./" aria-label="Markey HR home"><img src="brand/markey-hr-wordmark-light.svg" alt="Markey HR"></a></header><main>
-<p class="meta">Effective 11 October 2026 · App name changed from samaya to Markey HR on 26 December 2026 · Android package com.staffattendancemobile</p>
+<p class="meta">Effective 26 December 2026 · Android package com.staffattendancemobile</p>
 <h1>Privacy policy</h1>
-<p class="intro">Markey HR (earlier called samaya) is an employee attendance, leave and payroll app provided by tech evendri. Your employer creates and manages your account and determines which workplace features are available.</p>
-<p class="notice">Send private questions and requests about your workplace records to your employer's HR or company administrator. For technical app support, use the <a href="https://github.com/rahulmewada65/rosterly-landing/issues">Markey HR support page</a>. Do not post personal or workplace information publicly.</p>
-<h2>Information used by the app</h2>
-<ul><li><strong>Account and employee information:</strong> name, email, account and employee identifiers, company, department, shift, designation and other profile details your employer supplies, including a profile photo if provided.</li>
-<li><strong>Workplace records:</strong> check-in and check-out times, attendance history, leave requests and balances, and payroll or payslip information supplied by your employer.</li>
-<li><strong>Attendance location:</strong> when you grant location permission, the app can obtain your device's precise location for check-in or check-out and send those coordinates with the attendance record. The app does not request background location permission.</li>
-<li><strong>Face verification:</strong> with camera permission, the app captures an image and processes it on the device to detect a face and calculate a numerical face template. It sends the template to the employer's backend to enroll or compare your face for attendance. The face-verification flow does not upload the captured camera image; the Android processing flow removes its temporary image after processing. An employer-supplied profile photo is separate from this flow.</li>
-<li><strong>Device biometrics:</strong> supported fingerprint or device biometric authentication uses the operating system. Markey HR receives the authentication result and does not receive the operating system's fingerprint templates.</li>
-<li><strong>Technical information:</strong> authentication tokens enable your session. Service operation can involve request and error logs. The Google ML Kit face detection SDK can collect device, application, installation and SDK diagnostic information, including performance and error events, as described in <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>.</li></ul>
-<h2>Why information is processed</h2>
-<p>Information is used to authenticate your account, verify and record attendance, display your workplace records, process leave requests, provide payslips, support users and diagnose service problems. The employee app does not contain advertising. Camera and location access can be managed in Android settings; disabling them can prevent the related verification or attendance features from working.</p>
-<h2>Who can access information</h2>
-<p>Your employer's authorized administrators can access company information according to their roles. Information is processed by the backend and the infrastructure used to operate the service. Google processes SDK diagnostic information under its applicable policies. A payslip you choose to download or share may also be provided to the destination you select. This policy does not authorize use of workplace records for advertising.</p>
+<p class="intro">Markey HR (earlier called samaya) is an employee attendance, leave and payroll app provided by tech evendri. Your employer creates and manages your account and decides which features you use.</p>
+<p class="notice">Send private questions and requests about your records to your employer's HR or company administrator. For technical app support, use the <a href="https://github.com/rahulmewada65/rosterly-landing/issues">Markey HR support page</a>. That page is public, so do not post personal or workplace information there.</p>
+<h2>Information the app collects</h2>
+<ul>
+<li><strong>Account and job details:</strong> name, email, phone, employee code, company, department, shift, designation, joining date and a profile photo if one is added. Your employer usually enters these.</li>
+<li><strong>Attendance, leave and pay records:</strong> check-in and check-out times, how each was verified, leave requests and their reasons, salary and payslips, and letters or policies your employer sends you.</li>
+<li><strong>Face template:</strong> when you enrol your face, the app turns the camera image into a set of numbers on your phone and sends those numbers to our server. They are compared each time you check in or out by face. The enrolment images are not uploaded.</li>
+<li><strong>Check-in and check-out photos:</strong> when you check in or out by face, a small photo of your face is taken, uploaded and kept with that attendance record, so your employer can confirm who marked it.</li>
+<li><strong>Fingerprint or phone biometrics:</strong> these are checked by your phone. Markey HR only receives the result, never your fingerprint.</li>
+<li><strong>Location at check-in and check-out:</strong> with your permission, your phone's precise location is saved with the attendance record. Location is also saved when you start and end a client visit.</li>
+<li><strong>Live location while on duty:</strong> only if your employer turns this on for you. The app explains it before it starts. It then records your precise location, speed and phone battery level about every 3 minutes, or when you move about 50 metres, between check-in and check-out. This continues when the app is closed or not in use, and a notification stays on while it is sharing. It stops when you check out, log out or your employer turns it off. The app does not ask for "Allow all the time" location access.</li>
+<li><strong>Joining form:</strong> date of birth, gender, marital status, blood group, father's or spouse's name, personal email, other phone number, home addresses, emergency contact, and past jobs with last salary and reason for leaving. If you give someone else's details, such as an emergency contact, please tell them.</li>
+<li><strong>Bank details:</strong> account holder name, bank, account number, IFSC, branch and UPI ID, used to pay your salary.</li>
+<li><strong>Documents:</strong> photos of ID and other papers you or your employer upload, such as Aadhaar, PAN, driving licence, certificates or a cancelled cheque. A typed Aadhaar number is stored with only its last 4 digits, but the photo of the card shows whatever is printed on it.</li>
+<li><strong>Work you record in the app:</strong> tasks and notes, client visits with photos, client names, phone numbers and addresses you add, expense claims with bill photos, vehicle meter readings with photos, asset requests and resignation requests.</li>
+<li><strong>Technical information:</strong> sign-in tokens, a notification token for your phone, and server logs that can include your IP address, the time and the page requested.</li>
+</ul>
+<h2>Why it is used</h2>
+<p>To sign you in, confirm and record attendance, prevent someone else marking attendance for you, manage leave, field work, expenses and salary, keep the employee records your employer needs, send you work notifications, support users and fix problems. The app has no advertising, and your information is not sold.</p>
+<h2>Your choices</h2>
+<p>You can refuse or turn off camera, location and notification access in your phone's settings. Face check-in, location-based attendance, live location or notifications will then not work. You can skip the joining form and return to it later. Ask your employer which details they require and how you can mark attendance without face or location.</p>
+<h2>Who can see it</h2>
+<ul>
+<li><strong>Your employer:</strong> administrators, HR and managers see company records according to the access your employer gives them. Other staff cannot open your profile, bank details, documents, payslips or attendance.</li>
+<li><strong>tech evendri:</strong> runs the service and may access records when needed to support, secure or repair it.</li>
+<li><strong>Hosting and backup:</strong> the service runs on an Oracle Cloud server in Mumbai, India. Backup copies are also kept in Google Drive.</li>
+<li><strong>Google services in the app:</strong> Firebase Cloud Messaging delivers notifications, so it handles their text and your phone's notification token. Google ML Kit finds the face in the camera image on your phone and can send Google device, app and performance information, as described in <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>.</li>
+<li><strong>AI writing help:</strong> works only if it is switched on, and only when you use it. Your text, your instruction, your company's name and a short note about the form you are filling, such as the client or expense amount, are sent to Google's Gemini service to prepare a suggestion. Do not put bank, ID or health details in it.</li>
+<li><strong>AI assistant for administrators:</strong> works only if it is switched on. When an administrator asks it a question, the staff information needed for the answer, such as names, attendance, leave, expenses or salary, is sent to Google's Gemini service. It cannot read bank details, ID documents, face templates or photos.</li>
+<li><strong>Maps:</strong> maps on the administrator's screen are loaded from OpenStreetMap, which can see the map area being viewed but is not sent your name. If an administrator opens a location in Google Maps, that point is sent to Google.</li>
+</ul>
+<p>A payslip or file you download or share goes to the place you choose. Information may also be given to authorities when the law requires it.</p>
+<h2>How long it is kept</h2>
+<ul>
+<li><strong>Check-in and check-out photos:</strong> deleted automatically after 90 days.</li>
+<li><strong>Live location points:</strong> deleted automatically after 90 days.</li>
+<li><strong>Face template:</strong> until you remove it with <strong>Profile → Face ID → Remove</strong>, or your record is permanently deleted.</li>
+<li><strong>Other records</strong> (profile, bank details, documents, attendance, leave, pay, visits and expenses): until your employer deletes them. Your employer decides how long they are needed and may have to keep some by law.</li>
+<li><strong>Backups:</strong> deleted information can remain in backup copies for up to about 30 days.</li>
+</ul>
+<h2>Deleting your information</h2>
+<p>Signing out, uninstalling the app or being marked as inactive does not delete your records. Ask your employer to delete them; an authorised administrator can permanently delete a staff member's login and records. See the <a href="data-deletion.html">data deletion instructions</a>. You can also ask your employer for a copy of your information or to correct it.</p>
 <h2>Security</h2>
-<p>The Android release app communicates with the configured backend over HTTPS and disables cleartext network traffic. The backend hashes account passwords and uses authenticated, company-scoped access. No system can guarantee absolute security. Your employer and service administrator are responsible for configuring and securing their deployment and administrator access.</p>
-<h2>Retention and deletion</h2>
-<p>Workplace records are retained according to your employer's operational needs and applicable recordkeeping obligations. There is no single retention period configured for all companies in Markey HR. Ask your employer for the retention schedule that applies to your records.</p>
-<p>You can remove your enrolled face template using <strong>Profile → Face ID → Remove</strong>. This clears the current server-side face template and enrollment date. It does not erase attendance or payroll records, and any separately retained backups are subject to the deployment's retention process.</p>
-<p>Signing out, uninstalling the app, deactivating an account or archiving an employee does not delete all associated workplace records. In particular, archived employees' historical attendance is retained. To request account or other data deletion, use the <a href="data-deletion.html">data-deletion request instructions</a>. Records that must be retained for legal or employment purposes may remain; the employer or service administrator should explain the applicable reason and retention period.</p>
-<h2>Accounts and audience</h2>
-<p>Markey HR is intended for employees with employer-provided accounts. The employee app does not offer public account registration and is not designed for children.</p>
+<p>The app sends information over an encrypted (HTTPS) connection. Passwords are stored as hashes, each company's records are kept separate, and access depends on the role your employer gives. No system can be completely secure. Your employer is responsible for choosing who gets administrator access.</p>
+<h2>Accounts and age</h2>
+<p>Markey HR is for employees whose employer has given them an account. There is no public sign-up, and it is not designed for children.</p>
 <h2>Changes and contact</h2>
-<p>This page will be updated when the described app practices change. The effective date appears above. Privacy requests: your employer's HR or company administrator. Technical app support: <a href="https://github.com/rahulmewada65/rosterly-landing/issues">Markey HR support page</a>. Developer: tech evendri; app: Markey HR.</p>
+<p>This page is updated when the app's practices change, and the effective date is shown at the top. Privacy requests: your employer's HR or company administrator. Technical support: <a href="https://github.com/rahulmewada65/rosterly-landing/issues">Markey HR support page</a>. Developer: tech evendri; app: Markey HR.</p>
 <footer><a href="./">Markey HR home</a><a href="data-deletion.html">Request data deletion</a></footer>
 </main></body></html>
